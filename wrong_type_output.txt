@@ -1,0 +1,7 @@
+test_wrong_type.cpp:7:22: error: reference to type 'const std::string' (aka 'const basic_string<char>') could not bind to an rvalue of type 'int'
+    7 |     b.setBookDetails(42, "Jane Austen", "9780141439518", "2024-03-12", true);
+      |                      ^~
+./library.cpp:26:44: note: passing argument to parameter 't' here
+   26 |     void setBookDetails(const std::string& t, const std::string& a,
+      |                                            ^
+1 error generated.

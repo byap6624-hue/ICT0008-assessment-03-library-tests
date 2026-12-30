@@ -1,0 +1,22 @@
+VALID INITIALISATION
+Title: Pride and Prejudice | Author: Jane Austen | ISBN: 9780141439518 | Available
+Title: 1984 | Author: George Orwell | ISBN: 9780451524935 | Available
+Title: The Hobbit | Author: J. R. R. Tolkien | ISBN: 9780547928227 | Available
+
+SORT TESTS
+Ascending before: 9780141439518 9780451524935 9780547928227
+Ascending after:  9780141439518 9780451524935 9780547928227
+Descending before: 9780547928227 9780451524935 9780141439518
+Descending after:  9780141439518 9780451524935 9780547928227
+Mixed before: 9780451524935 9780547928227 9780141439518
+Mixed after:  9780141439518 9780451524935 9780547928227
+
+BORROW / RETURN
+Borrow, second borrow rejection, return and re-borrow: PASS
+
+INVALID INFORMATION
+Title:  | Author: Jane Austen | ISBN: 9780141439518 | Available
+Title: 1984 | Author: George Orwell | ISBN: not-an-isbn | Available
+Title: The Hobbit | Author: J. R. R. Tolkien | ISBN: 9780547928227 | Available
+Original setter accepts blank title, nonnumeric ISBN and invalid date: validation missing.
+All executable assertions passed; semantic validation remains a defect.
